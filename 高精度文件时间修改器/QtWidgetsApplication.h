@@ -11,9 +11,7 @@ using namespace std;
 #include <QtWidgets/QSpinbox>
 #include <QFileDialog>
 
-//被禁用代码：using namespace Ui;
-
-	class QtWidgetsApplication : public QMainWindow//被禁用代码：,public Ui::QtWidgetsApplicationClass
+	class QtWidgetsApplication : public QMainWindow
 {
 	Q_OBJECT
 
