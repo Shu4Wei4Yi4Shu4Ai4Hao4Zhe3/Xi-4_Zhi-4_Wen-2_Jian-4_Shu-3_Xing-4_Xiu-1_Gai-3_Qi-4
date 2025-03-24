@@ -131,9 +131,6 @@
 				{ return "";}
 					void Shun_4_Dai_4_Gao_1_Wei_4_Tian_2_Chong_1_Ling_2_De_1_Shua_1_Xin_1()
 				{
-					/*被禁用代码：QString Tiao_2_Shi_4_Yong_4_Jing_4_Wen_2_Ben_3=cleanText();
-					int Tiao_2_Shi_4_Yong_4_Shu_1_Ru_4_Kuang_1_Zhi_2=value();*/
-					//被禁用代码：setPrefix("");
 					if(!Kong_1_Zhi_4)
 							setPrefix(Sheng_1_Cheng_2_Shua_1_Xin_1_Xian_3_Shi_4_Suo_3_Shun_4_Dai_4_Qian_2_Chuo_4())
 						;
@@ -257,8 +254,6 @@
 			{ return Geng_4_Xi_4_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->Fu_4_Hao_4_Xian_3_Shi_4_Wei_4_Hao_4_Di_1_Chu_1_Ben_3_Shu_1_Ru_4_Kuang_1(); }
 				QString textFromValue(int Dan_1_Wei_4_Shu_4_Zhi_2)const override
 			{
-				/*被禁用代码：if(999==Dan_1_Wei_4_Shu_4_Zhi_2&&0==Geng_4_Xi_4_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->value())
-					cout<<"来到出问题的执行用户输入转单位值的地方。";*/
 					bool
 							Ying_1_Jin_4_Xing_2_Fu_4_Zhi_Te_4_Xv_1_Chu_4_Li_3_Fang_1_Shi_4
 						=
@@ -320,11 +315,6 @@
 							""
 				;
 			}
-			/*被禁用代码：	void Jin_3_Xiang_4_Xi_1_Shua_1_Xin_1_Gao_1_Wei_4_Tian_2_Lin_2_She_4_Zhi_4()override
-			{
-				Shun_4_Dai_4_Gao_1_Wei_4_Tian_2_Chong_1_Ling_2_De_1_Shua_1_Xin_1();
-				Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1::Jin_3_Xiang_4_Xi_1_Shua_1_Xin_1_Gao_1_Wei_4_Tian_2_Lin_2_She_4_Zhi_4();
-			}*/
 				void Gen_1_Jv_4_Zheng_4_Fu_4_Shua_1_Xin_1_Qian_2_Dao_3_Lin_2_She_4_Zhi_4()override
 			{
 				if(Cha_2_Xvn_2_Ben_3_Tiao_2_Mu_4_Zheng_4_Fu_4 () && Fu_4_Hao_4_Xian_3_Shi_4_Wei_4_Hao_4_Gao_1_Da_2_Ben_3_Shu_1_Ru_4_Kuang_1())
