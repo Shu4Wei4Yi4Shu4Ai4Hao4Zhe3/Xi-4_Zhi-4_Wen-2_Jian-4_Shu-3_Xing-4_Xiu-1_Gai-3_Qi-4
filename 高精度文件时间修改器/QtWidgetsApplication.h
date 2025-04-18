@@ -12,19 +12,20 @@ using namespace std;
 #include <QFileDialog>
 
 	class QtWidgetsApplication : public QMainWindow
-{
-	Q_OBJECT
+		{
+			Q_OBJECT
 
-	public:
-		QtWidgetsApplication(QWidget *parent = nullptr);
-		~QtWidgetsApplication();
+			public:
+				QtWidgetsApplication(QWidget *parent = nullptr);
+				~QtWidgetsApplication();
 	
-	private:
-		Ui::QtWidgetsApplicationClass ui;
+			private:
+				Ui::QtWidgetsApplicationClass ui;
 
-	private slots:
-		void Lv_3_Xing_2_Gong_4_Wen_2_Jian_4_Xvan_3_Ze_2();
-		void Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3();
+			private slots:
+				void Lv_3_Xing_2_Gong_4_Wen_2_Jian_4_Xvan_3_Ze_2();
+				void Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3();
 
-	protected:
-};
+			protected:
+		}
+;

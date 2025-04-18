@@ -72,13 +72,13 @@
             </sizepolicy>
            </property>
            <property name="title">
-            <string>时刻制：</string>
+            <string>时区：</string>
            </property>
            <layout class="QHBoxLayout" name="horizontalLayout_2">
             <item alignment="Qt::AlignmentFlag::AlignLeft">
-             <widget class="QRadioButton" name="Xie_2_Tiao_2_Shi_4_Jie_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
+             <widget class="QRadioButton" name="Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
               <property name="text">
-               <string>协调世界时（ＵＴＣ）</string>
+               <string>格林尼治时（ＵＴＣ）</string>
               </property>
              </widget>
             </item>
@@ -156,7 +156,7 @@
  <tabstops>
   <tabstop>Lu_4_Jing_4_Kuang_1</tabstop>
   <tabstop>Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3</tabstop>
-  <tabstop>Xie_2_Tiao_2_Shi_4_Jie_4_Shi_2_Xvan_3_Xiang_4_Niu_3</tabstop>
+  <tabstop>Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3</tabstop>
