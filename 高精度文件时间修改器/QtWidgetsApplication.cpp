@@ -434,27 +434,6 @@
 				{}
 		}
 ;
-	pair<int,int> Biao_3_Zhong_1_Xv_4_Hao_4_Dui_4_Ying_4_Dan_1_Wei_4_Hao_4(int Biao_3_Zhong_1_Xv_4_Hao_4)
-{
-		int
-					Xian_4_Fu_2_Qian_2_Te_4_Shu_1_Dan_1_Wei_4_Hao_4=Biao_3_Zhong_1_Xv_4_Hao_4/2-Guo_2_Ji_4_Dan_1_Wei_4_Ci_2_Tou_2_Chang_2_Mu_4_Shu_4
-				,
-						Te_4_Shu_1_Dan_1_Wei_4_Hao_4
-					=
-							0 > Xian_4_Fu_2_Qian_2_Te_4_Shu_1_Dan_1_Wei_4_Hao_4
-						?
-							0
-						:
-								Te_4_Shu_1_Dan_1_Wei_4_Hao_4_Shang_4_Xian_4>Xian_4_Fu_2_Qian_2_Te_4_Shu_1_Dan_1_Wei_4_Hao_4
-							?
-								Xian_4_Fu_2_Qian_2_Te_4_Shu_1_Dan_1_Wei_4_Hao_4
-							:
-								Te_4_Shu_1_Dan_1_Wei_4_Hao_4_Shang_4_Xian_4
-			,
-				Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4=Te_4_Shu_1_Dan_1_Wei_4_Hao_4-Xian_4_Fu_2_Qian_2_Te_4_Shu_1_Dan_1_Wei_4_Hao_4
-	;
-	return make_pair(Te_4_Shu_1_Dan_1_Wei_4_Hao_4,Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4);
-}
 	void QtWidgetsApplication::Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3()
 {
 	QTableWidget* Wen_2_Jian_4_Shi_2_Jian_1_Biao_3 = ui.Wen_2_Jian_4_Shi_2_Jian_1_Biao_3;
@@ -603,29 +582,34 @@
 			return
 	;
 	//被禁用代码：cout << "时间表生成开始。\n..." << endl;
-	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setColumnCount(Shi_2_Ji_4_Biao_3_Lie_4_Shu_4);
-	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setRowCount(Shi_2_Jian_1_Chuo_1_Xiang_4_Shu_4);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setEditTriggers(QAbstractItemView::NoEditTriggers);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setSelectionBehavior(QAbstractItemView::SelectRows);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setSelectionMode(QAbstractItemView::MultiSelection);
 	//被禁用代码：Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setAlternatingColumnColors(true);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->verticalHeader()->setSectionResizeMode(QHeaderView::Fixed);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->horizontalHeader()->setSectionResizeMode(QHeaderView::ResizeToContents);
-	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->horizontalHeader()->setSectionResizeMode(0,QHeaderView::Interactive);
+	bool Zai_4_Biao_3_Tou_2_Hang_2 = true;
 		for (int Hang_2_Hao_4 = -1;Shi_2_Jian_1_Chuo_1_Xiang_4_Shu_4 > Hang_2_Hao_4;Hang_2_Hao_4++)
 	{
-		bool Zai_4_Biao_3_Tou_2_Hang_2 = 0 > Hang_2_Hao_4,Guo_4_Ri_4_Wei_4_Hou_4=false;
+			bool
+					Guo_4_Ri_4_Wei_4_Hou_4=false
+				,
+					Zai_4_Dan_1_Wei_4_Lie_4_Shang_4=true
+		;
 			Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4
 				Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4=Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[Hang_2_Hao_4]
 		;
 			if(!Zai_4_Biao_3_Tou_2_Hang_2)
+		{
+			Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->insertRow(Hang_2_Hao_4);
 					Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setVerticalHeaderItem
 				(
 					Hang_2_Hao_4
 				,
 					new QTableWidgetItem(Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4.Biao_1_Shi_2+"时间：")
 				)
-		;
+			;
+		}
 		Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1 *Geng_4_Da_4_Yi_1_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1=NULL,*Zui_4_Da_4_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1=NULL;
 		int Sheng_4_Yv_2_Pai_2_Chu_4_Gao_1_Wei_4_Kuang_1_Shu_4=4;
 			ULONGLONG
@@ -637,27 +621,34 @@
 				,
 					Ri_4_Shang_4_Dang_1_Qian_2_Rao_4_Hui_2_Zhi_2 = 0
 		;
-			for (int Lie_4_Hao_4 = 0;Shi_2_Ji_4_Biao_3_Lie_4_Shu_4 > Lie_4_Hao_4;Lie_4_Hao_4++)
+			for
+				(
+						int
+								Lie_4_Hao_4 = 0
+							,
+								Te_4_Shu_1_Dan_1_Wei_4_Hao_4 = 0
+							,
+								Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4 = Guo_2_Ji_4_Dan_1_Wei_4_Ci_2_Tou_2_Chang_2_Mu_4_Shu_4
+							,
+								Dui_4_Ying_4_Die_2_Hong_2_Dan_1_Wei_4_Hao_4
+					;
+						Shi_2_Ji_4_Biao_3_Lie_4_Shu_4 > Lie_4_Hao_4
+					;
+						Lie_4_Hao_4++
+				)
 		{
+			if(Zai_4_Biao_3_Tou_2_Hang_2)Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->insertColumn(Lie_4_Hao_4);
 			QString Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Wen_2_Zi_4;
-			pair<int,int> Dui_4_Ying_4_Shi_2_Jian_1_Dan_1_Wei_4_Hao_4= Biao_3_Zhong_1_Xv_4_Hao_4_Dui_4_Ying_4_Dan_1_Wei_4_Hao_4(Lie_4_Hao_4 + 1);
 				int
-						Te_4_Shu_1_Dan_1_Wei_4_Hao_4 = Dui_4_Ying_4_Shi_2_Jian_1_Dan_1_Wei_4_Hao_4.first
-					,
-						Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4 = Dui_4_Ying_4_Shi_2_Jian_1_Dan_1_Wei_4_Hao_4.second
-					,
 						Te_4_Shu_1_Shi_2_Ke_4_Dan_1_Wei_4_Hao_4=Te_4_Shu_1_Dan_1_Wei_4_Hao_4-Te_4_Shu_1_Ri_4_Qi_1_Dan_1_Wei_4_Shu_4
-					,
-						Dui_4_Ying_4_Die_2_Hong_2_Dan_1_Wei_4_Hao_4=Biao_3_Zhong_1_Xv_4_Hao_4_Dui_4_Ying_4_Dan_1_Wei_4_Hao_4(Lie_4_Hao_4).second
 			;
 				bool
-						Zai_4_Dan_1_Wei_4_Lie_4_Shang_4=0==Lie_4_Hao_4%2
-					,
 						Pan_4_Duan_4_Qi_1_Ke_4_Jie_2_Guo_3=Te_4_Shu_1_Ri_4_Qi_1_Dan_1_Wei_4_Shu_4>Te_4_Shu_1_Dan_1_Wei_4_Hao_4
 					,
 						Zai_4_Te_4_Shu_1_Shi_2_Jian_1_Dan_1_Wei_4_Shang_4=0<=Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4&&0<Te_4_Shu_1_Dan_1_Wei_4_Hao_4
 			;
 				if (Zai_4_Dan_1_Wei_4_Lie_4_Shang_4)
+			{
 						if (Zai_4_Biao_3_Tou_2_Hang_2)
 								Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Wen_2_Zi_4
 							=
@@ -740,34 +731,7 @@
 						Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Shu_1_Ru_4_Kuang_1->Zai_4_Zui_4_Cu_1_Te_4_Shu_1_Dan_1_Wei_4_Hou_4=0 < Te_4_Shu_1_Dan_1_Wei_4_Hao_4;
 						if(0!=Ri_4_Xia_4_Dang_1_Qian_2_Huan_4_Suan_4_Chu_2_Zhi_2)
 								if(Guo_4_Ri_4_Wei_4_Hou_4)
-							{/*被禁用代码：
-									ULONGLONG
-												Tiao_2_Shi_4_Yong_4_Shi_2_Jian_1_Chuo_1_Zhi_2
-											=
-														(
-																(((ULONGLONG)Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4.Shi_2_Jian_1_Chuo_1_Zhi_2.dwHighDateTime)<<32)
-															+
-																Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4.Shi_2_Jian_1_Chuo_1_Zhi_2.dwLowDateTime
-														)
-										,
-												Tiao_2_Shi_4_Yong_4_Zi_4_Pi_3_Pei_4_Bei_4_Lv_4_Qv_3_Zhong_1_Jian_1_Wei_4_Shi_2_Jian_1_Chuo_1_Zhi_2
-											=
-														Tiao_2_Shi_4_Yong_4_Shi_2_Jian_1_Chuo_1_Zhi_2
-													*
-														100
-												%
-													Ri_4_Xia_4_Dang_1_Qian_2_Rao_4_Hui_2_Zhi_2
-											/
-												Ri_4_Xia_4_Dang_1_Qian_2_Huan_4_Suan_4_Chu_2_Zhi_2/*被禁用代码：
-										,
-												Tiao_2_Shi_4_Yong_4_Ta_1_Pi_3_Pei_4_Bei_4_Lv_4_Qv_3_Zhong_1_Jian_1_Wei_4_Shi_2_Jian_1_Chuo_1_Zhi_2
-											=
-														Tiao_2_Shi_4_Yong_4_Shi_2_Jian_1_Chuo_1_Zhi_2
-													%
-														(Ri_4_Xia_4_Dang_1_Qian_2_Rao_4_Hui_2_Zhi_2/100)
-												/
-													(Ri_4_Xia_4_Dang_1_Qian_2_Huan_4_Suan_4_Chu_2_Zhi_2/100)*/
-								//被禁用代码：;
+							{
 											static_cast<Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1*>(Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Shu_1_Ru_4_Kuang_1)->Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
 										->
 											setValue
@@ -866,6 +830,11 @@
 						Geng_4_Da_4_Yi_1_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1 = Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Shu_1_Ru_4_Kuang_1;
 						Sheng_4_Yv_2_Pai_2_Chu_4_Gao_1_Wei_4_Kuang_1_Shu_4--;
 					}//数值显示
+					Dui_4_Ying_4_Die_2_Hong_2_Dan_1_Wei_4_Hao_4 = Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4;
+					if (0 < Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4 || Te_4_Shu_1_Dan_1_Wei_4_Hao_4_Shang_4_Xian_4 <= Te_4_Shu_1_Dan_1_Wei_4_Hao_4)
+						Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2_Hao_4--;
+					else Te_4_Shu_1_Dan_1_Wei_4_Hao_4++;
+			}
 				else
 						Gai_1_Dan_1_Yvan_2_Ge_2_De_1_Wen_2_Zi_4
 					=
@@ -884,13 +853,16 @@
 					Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setHorizontalHeaderItem(Lie_4_Hao_4, Dai_4_Tian_1_Jia_1_Dan_1_Yvan_2_Ge_2_Xiang_4);
 				else
 					if (!Zai_4_Dan_1_Wei_4_Lie_4_Shang_4)
-							Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setItem(Hang_2_Hao_4, Lie_4_Hao_4, Dai_4_Tian_1_Jia_1_Dan_1_Yvan_2_Ge_2_Xiang_4)
+						Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setItem(Hang_2_Hao_4, Lie_4_Hao_4, Dai_4_Tian_1_Jia_1_Dan_1_Yvan_2_Ge_2_Xiang_4)
 			;
+			Zai_4_Dan_1_Wei_4_Lie_4_Shang_4 = !Zai_4_Dan_1_Wei_4_Lie_4_Shang_4;
 		}
 			if (!Zai_4_Biao_3_Tou_2_Hang_2)
 				Zui_4_Da_4_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1->Gen_1_Jv_4_Zheng_4_Fu_4_Shua_1_Xin_1_Qian_2_Dao_3_Lin_2_She_4_Zhi_4()
 		;
+		Zai_4_Biao_3_Tou_2_Hang_2 = false;
 	}
+	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->horizontalHeader()->setSectionResizeMode(0,QHeaderView::Interactive);
 	//被禁用代码：cout<<"时间表生成完成。" << endl;
 }
 	void QtWidgetsApplication::Lv_3_Xing_2_Gong_4_Wen_2_Jian_4_Xvan_3_Ze_2()
