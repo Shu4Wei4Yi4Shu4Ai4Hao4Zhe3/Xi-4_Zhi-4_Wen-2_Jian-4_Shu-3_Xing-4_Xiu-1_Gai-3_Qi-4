@@ -88,6 +88,59 @@
 		=
 			{ {"创建"} ,{"修改"} ,{"更变"},{"访问"} }
 ;
+	void QtWidgetsApplication::Du_2_Qv_3_Wen_2_Jian_4_Shi_2_Jian_1(QRadioButton* Zhi_3_Ding_4_Mou_2_Zhuan_3_Huan_4_Mo_2_Shi_4_De_1_Niu_3,std::function<BOOL(const FILETIME*,LPFILETIME)> Zhuan_3_Huan_4_Fang_1_Shi_4)
+{
+		if(Zhi_3_Ding_4_Mou_2_Zhuan_3_Huan_4_Mo_2_Shi_4_De_1_Niu_3->isChecked())
+	{
+		QByteArray Huan_3_Cun_2_Lu_4_Jin_4_Zi_4_Fu_2_Chuan_4_Shu_4_Jv_4=ui.Lu_4_Jing_4_Kuang_1->text().toLocal8Bit();
+			HANDLE
+					Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
+				=
+						CreateFile
+					(
+						Huan_3_Cun_2_Lu_4_Jin_4_Zi_4_Fu_2_Chuan_4_Shu_4_Jv_4.constData()
+					,
+						0
+					,
+						FILE_SHARE_READ + FILE_SHARE_WRITE + FILE_SHARE_DELETE
+					,
+						NULL
+					,
+						OPEN_EXISTING
+					,
+						FILE_ATTRIBUTE_NORMAL+FILE_FLAG_BACKUP_SEMANTICS
+					,
+						NULL
+					)
+		;
+			LPFILETIME
+				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1=new FILETIME
+		;
+				GetFileTime
+			(
+				Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
+			,
+				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1
+			,
+				Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1
+			,
+				Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1
+			)
+		;
+			auto
+					Zhuan_3_Huan_4_Bing_3_Ban_1_Yun_4_Shi_2_Jian_1_Zhi_2
+				=
+						[&](LPFILETIME Mou_2_Xiang_4_Shi_2_Jian_1_Xin_4_Xi_1, int Shi_2_Jian_1_Xiang_4_Mu_4_Biao_3_Zhong_1_Xv_4_Hao_4)
+				{
+					Zhuan_3_Huan_4_Fang_1_Shi_4(Mou_2_Xiang_4_Shi_2_Jian_1_Xin_4_Xi_1, Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[Shi_2_Jian_1_Xiang_4_Mu_4_Biao_3_Zhong_1_Xv_4_Hao_4].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1());
+					delete Mou_2_Xiang_4_Shi_2_Jian_1_Xin_4_Xi_1;
+				}
+		;
+		Zhuan_3_Huan_4_Bing_3_Ban_1_Yun_4_Shi_2_Jian_1_Zhi_2(Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1,0);
+		Zhuan_3_Huan_4_Bing_3_Ban_1_Yun_4_Shi_2_Jian_1_Zhi_2(Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1,3);
+		Zhuan_3_Huan_4_Bing_3_Ban_1_Yun_4_Shi_2_Jian_1_Zhi_2(Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1,1);
+	}
+}
 	class Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1 : public QSpinBox
 		{
 			/*被禁用代码：	int valueFromText(const QString& RAW_Shu_1_Ru_4)const override
@@ -440,144 +493,45 @@
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->clear();
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setColumnCount(0);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setRowCount(0);
-	QByteArray Huan_3_Cun_2_Lu_4_Jin_4_Zi_4_Fu_2_Chuan_4_Shu_4_Jv_4=ui.Lu_4_Jing_4_Kuang_1->text().toLocal8Bit();
-	LPCSTR Ben_3_Di_4_Hua_4_Lu_4_Jin_4=Huan_3_Cun_2_Lu_4_Jin_4_Zi_4_Fu_2_Chuan_4_Shu_4_Jv_4.constData();
-		HANDLE
-				Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
-			=
-					CreateFile
-				(
-					Ben_3_Di_4_Hua_4_Lu_4_Jin_4
-				,
-					0
-				,
-					FILE_SHARE_READ + FILE_SHARE_WRITE + FILE_SHARE_DELETE
-				,
-					NULL
-				,
-					OPEN_EXISTING
-				,
-					FILE_ATTRIBUTE_NORMAL+FILE_FLAG_BACKUP_SEMANTICS
-				,
-					NULL
-				)
+			Du_2_Qv_3_Wen_2_Jian_4_Shi_2_Jian_1
+		(
+			ui.Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3
+		,
+				[](const FILETIME * Zhuan_3_Huan_4_Qian_2_Shi_2_Jian_1, LPFILETIME Zhuan_3_Huan_4_Hou_4_Shi_2_Jian_1)->BOOL
+			{*Zhuan_3_Huan_4_Hou_4_Shi_2_Jian_1 = *Zhuan_3_Huan_4_Qian_2_Shi_2_Jian_1;return false;}
+		)
 	;
-		if (ui.Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3->isChecked())
-				GetFileTime
-			(
-				Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
-			,
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[0].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1()
-			,
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[3].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1()
-			,
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[1].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1()
-			)
-		;
-
-		if(ui.Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3->isChecked())
-	{
-			LPFILETIME
-				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1=new FILETIME
-		;
-				GetFileTime
-			(
-				Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
-			,
-				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1
-			,
-				Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1
-			,
-				Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1
-			)
-		;
-		FileTimeToLocalFileTime(Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1,Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[0].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1());
-		FileTimeToLocalFileTime(Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1,Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[3].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1());
-		FileTimeToLocalFileTime(Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1,Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[1].Gong_4_She_4_Shi_2_Jian_1_Xin_4_Xi_1());
-		delete Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1;
-		delete Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1;
-		delete Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1;
-	}
-		if(ui.Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3->isChecked())
-	{
-			LPFILETIME
-				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1=new FILETIME,Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1=new FILETIME
-		;
-				GetFileTime
-			(
-				Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4
-			,
-				Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1
-			,
-				Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1
-			,
-				Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1
-			)
-		;
-		ULONGLONG
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Chuang_4_Jian_4_Shi_2_Jian_1
-			=
-					(
-							(((ULONGLONG)(*Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1).dwHighDateTime)<<32)
+	Du_2_Qv_3_Wen_2_Jian_4_Shi_2_Jian_1(ui.Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3,FileTimeToLocalFileTime);
+			Du_2_Qv_3_Wen_2_Jian_4_Shi_2_Jian_1
+		(
+			ui.Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3
+		,
+				[=]
+				(const FILETIME * Zhuan_3_Huan_4_Qian_2_Shi_2_Jian_1, LPFILETIME Zhuan_3_Huan_4_Hou_4_Shi_2_Jian_1)->BOOL
+			{
+					ULONGLONG
+							Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Shi_2_Jian_1
+					=
+							(
+									(((ULONGLONG)Zhuan_3_Huan_4_Qian_2_Shi_2_Jian_1->dwHighDateTime)<<32)
+								+
+									Zhuan_3_Huan_4_Qian_2_Shi_2_Jian_1->dwLowDateTime
+							)
 						+
-							(*Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1).dwLowDateTime
-					)
-				+
-						static_cast<LONGLONG>(ui.Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3->currentIndex()-Ban_4_Tian_1_Xiao_3_Shi_2_Shu_4)*60 * 60 * 1000 * 1000 * 1000 / 100
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[0].Shi_2_Jian_1_Chuo_1_Zhi_2.dwHighDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Chuang_4_Jian_4_Shi_2_Jian_1>>32
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[0].Shi_2_Jian_1_Chuo_1_Zhi_2.dwLowDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Chuang_4_Jian_4_Shi_2_Jian_1
-		;
-		Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[0].Kong_1_Zhi_4 = FALSE;
-			ULONGLONG
-					Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Xiu_1_Gai_3_Shi_2_Jian_1
-				=
-						(
-								(((ULONGLONG)(*Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1).dwHighDateTime)<<32)
-							+
-								(*Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1).dwLowDateTime
-						)
-					+
-							static_cast<LONGLONG>(ui.Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3->currentIndex()-Ban_4_Tian_1_Xiao_3_Shi_2_Shu_4)*60 * 60 * 1000 * 1000 * 1000 / 100
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[3].Shi_2_Jian_1_Chuo_1_Zhi_2.dwHighDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Xiu_1_Gai_3_Shi_2_Jian_1>>32
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[3].Shi_2_Jian_1_Chuo_1_Zhi_2.dwLowDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Xiu_1_Gai_3_Shi_2_Jian_1
-		;
-		Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[3].Kong_1_Zhi_4 = FALSE;
-			ULONGLONG
-					Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Fang_3_Wen_4_Shi_2_Jian_1
-			=
-					(
-							(((ULONGLONG)(*Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1).dwHighDateTime)<<32)
-						+
-							(*Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1).dwLowDateTime
-					)
-				+
-						static_cast<LONGLONG>(ui.Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3->currentIndex()-Ban_4_Tian_1_Xiao_3_Shi_2_Shu_4)*60 * 60 * 1000 * 1000 * 1000 / 100
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[1].Shi_2_Jian_1_Chuo_1_Zhi_2.dwHighDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Fang_3_Wen_4_Shi_2_Jian_1>>32
-		;
-				Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[1].Shi_2_Jian_1_Chuo_1_Zhi_2.dwLowDateTime
-			=
-				Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Fang_3_Wen_4_Shi_2_Jian_1
-		;
-		Wen_2_Jian_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4_Biao_3[1].Kong_1_Zhi_4 = FALSE;
-		delete Gai_1_Wen_2_Jian_4_Chuang_4_Jian_4_Shi_2_Jian_1;
-		delete Gai_1_Wen_2_Jian_4_Xiu_1_Gai_3_Shi_2_Jian_1;
-		delete Gai_1_Wen_2_Jian_4_Fang_3_Wen_4_Shi_2_Jian_1;
-	}
+								static_cast<LONGLONG>(ui.Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3->currentIndex()-Ban_4_Tian_1_Xiao_3_Shi_2_Shu_4)*60 * 60 * 1000 * 1000 * 1000 / 100
+				;
+						Zhuan_3_Huan_4_Hou_4_Shi_2_Jian_1->dwHighDateTime
+					=
+						Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Shi_2_Jian_1>>32
+				;
+						Zhuan_3_Huan_4_Hou_4_Shi_2_Jian_1->dwLowDateTime
+					=
+						Mou_2_Shi_2_Qv_1_Shi_2_Biao_3_Shi_4_Shi_2_Jian_1
+				;
+				return false;
+			}
+		)
+	;
 		if(!(ui.Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3->isChecked()||ui.Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3->isChecked()|| ui.Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3->isChecked()))
 			return
 	;
