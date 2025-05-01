@@ -36,12 +36,10 @@
     <Import Project="$(QtMsBuild)\qt_defaults.props" />
   </ImportGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="QtSettings">
-    <QtInstall>6.8.1_msvc2022_64</QtInstall>
     <QtModules>core;gui;uitools;widgets</QtModules>
     <QtBuildConfig>debug</QtBuildConfig>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'" Label="QtSettings">
-    <QtInstall>QtDesignStudio_qt6_design_studio_reduced_version</QtInstall>
     <QtModules>core;gui;widgets</QtModules>
     <QtBuildConfig>release</QtBuildConfig>
   </PropertyGroup>
@@ -94,7 +92,7 @@
   <ItemGroup>
     <QtRcc Include="QtWidgetsApplication.qrc" />
     <QtUic Include="QtWidgetsApplication.ui" />
-    <QtMoc Include="QtWidgetsApplication.h" />
+    <ClInclude Include="QtWidgetsApplication.h" />
     <ClCompile Include="QtWidgetsApplication.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>

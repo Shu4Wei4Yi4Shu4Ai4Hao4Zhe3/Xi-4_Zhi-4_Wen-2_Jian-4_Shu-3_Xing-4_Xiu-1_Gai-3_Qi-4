@@ -1,0 +1,460 @@
+<FlowDocument xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" FontFamily="Segoe UI" FontSize="12">
+  <FlowDocument.Tag><![CDATA[{
+  "timestamp": "2025-04-30 20:23:23",
+  "files": {
+    "C:\\Users\\xiajilvboqi\\source\\repos\\高精度文件时间修改器\\Sample-Test1\\Sample-Test1.vcxproj": {
+      "before": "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",
+      "after": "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"
+    }
+  }
+}]]></FlowDocument.Tag>
+  <Section Margin="0,24" TextAlignment="Center">
+    <Paragraph FontSize="24" FontWeight="Bold" Margin="12,0">
+      <LineBreak />
+      <Span Foreground="Gray">Qt Visual Studio Tools</Span>
+    </Paragraph>
+    <Paragraph FontSize="42" Margin="12,0" FontWeight="Bold">
+      <Span TextDecorations="Underline">Project Format Conversion</Span>
+    </Paragraph>
+    <Paragraph Margin="12,8" FontSize="18">
+      <Span>Report generated on 2025-04-30 20:23:23</Span>
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Files</Span>
+    </Paragraph>
+    <Paragraph Margin="24,12,0,0">
+      <Span FontFamily="Consolas" FontSize="14" Background="WhiteSmoke"><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+      <LineBreak />
+      <Hyperlink NavigateUri="file://C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj?before">[Before]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj?after">[After]</Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj?diff&amp;before&amp;after">
+                        [Diff before/after]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj?diff&amp;before&amp;current">
+                        [Diff before/current]
+                    </Hyperlink>
+      <Hyperlink NavigateUri="file://C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj?diff&amp;after&amp;current">
+                        [Diff after/current]
+                    </Hyperlink>
+      <LineBreak />
+    </Paragraph>
+  </Section>
+  <Section>
+    <Paragraph FontSize="32" FontWeight="Bold" Margin="12,0">
+      <Span>Changes</Span>
+    </Paragraph>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Converting custom build steps to Qt/MSBuild items]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightCoral"><![CDATA[<AdditionalIncludeDirectories>$]]></Span><Span><![CDATA[(QTDIR);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightGreen"><![CDATA[<AdditionalIncludeDirectories>GeneratedFiles\$(ConfigurationName);GeneratedFiles;$]]></Span><Span><![CDATA[(QTDIR);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightCoral"><![CDATA[<AdditionalIncludeDirectories>$]]></Span><Span><![CDATA[(QTDIR);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[      ]]></Span><Span Background="LightGreen"><![CDATA[<AdditionalIncludeDirectories>GeneratedFiles\$(ConfigurationName);GeneratedFiles;$]]></Span><Span><![CDATA[(QTDIR);%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Enabling multi-processor compilation]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[      <MultiProcessorCompilation>true</MultiProcessorCompilation>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Project format version]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Keyword>QtVS_v304</Keyword>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Fallback for QTMSBUILD environment variable]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <QtMsBuild Condition="'$(QtMsBuild)'=='' OR !Exists('$(QtMsBuild)\qt.targets')">$(MSBuildProjectDirectory)\QtMsBuild</QtMsBuild>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Default Qt properties]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt_defaults.props" Condition="Exists('$(QtMsBuild)\qt_defaults.props')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt build settings]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <PropertyGroup Label="QtSettings" Condition="'$(Configuration)|$(Platform)'=='Release|x64'" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Warn if Qt/MSBuild is not found]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Target Name="QtMsBuildNotFound" BeforeTargets="CustomBuild;ClCompile" Condition="!Exists('$(QtMsBuild)\qt.targets') OR !Exists('$(QtMsBuild)\Qt.props')">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Message Importance="High" Text="QtMsBuild: could not locate qt.targets, qt.props; project may not build correctly." />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </Target>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt property sheet]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[  <ImportGroup ]]></Span><Span Background="LightCoral"><![CDATA[Label="PropertySheets" />]]></Span>
+            </Paragraph>
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span><![CDATA[  <ImportGroup ]]></Span><Span Background="LightGreen"><![CDATA[Label="PropertySheets">]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[    <Import Project="$(QtMsBuild)\Qt.props" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  </ImportGroup>]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+    <Paragraph FontSize="20" FontWeight="Bold" Margin="12">
+      <Span><![CDATA[🡺 Qt targets]]></Span>
+    </Paragraph>
+    <Table CellSpacing="0" BorderBrush="Gray" BorderThickness="0.5">
+      <Table.Columns>
+        <TableColumn />
+        <TableColumn />
+      </Table.Columns>
+      <TableRowGroup>
+        <TableRow Background="Orange">
+          <TableCell ColumnSpan="2" BorderThickness="0.5" BorderBrush="Gray">
+            <Paragraph Margin="10,5" FontWeight="Bold">
+              <Span><![CDATA[C:\Users\xiajilvboqi\source\repos\高精度文件时间修改器\Sample-Test1\Sample-Test1.vcxproj]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+        <TableRow>
+          <TableCell ColumnSpan="2" Background="WhiteSmoke" BorderBrush="Gray" BorderThickness="0.5" />
+        </TableRow>
+        <TableRow>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0" />
+          </TableCell>
+          <TableCell BorderThickness="0, 0, 0.5, 0" BorderBrush="Gray">
+            <Paragraph FontFamily="Consolas" Margin="4, 0">
+              <Span Background="LightGreen"><![CDATA[  <Import Project="$(QtMsBuild)\qt.targets" Condition="Exists('$(QtMsBuild)\qt.targets')" />]]></Span>
+            </Paragraph>
+          </TableCell>
+        </TableRow>
+      </TableRowGroup>
+    </Table>
+  </Section>
+  <Section>
+    <Paragraph />
+  </Section>
+</FlowDocument>
+<!--/3qQ2lhG/z/Xdk6B6dAQMq3k8TnukQsdd1UD6yYJIYQ=-->

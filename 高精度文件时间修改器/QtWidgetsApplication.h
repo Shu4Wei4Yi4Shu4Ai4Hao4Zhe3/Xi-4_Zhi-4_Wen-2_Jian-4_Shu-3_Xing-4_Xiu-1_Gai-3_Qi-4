@@ -14,7 +14,7 @@ using namespace std;
 
 	class QtWidgetsApplication : public QMainWindow
 		{
-			Q_OBJECT
+			//被禁用代码：Q_OBJECT
 
 			public:
 				QtWidgetsApplication(QWidget *parent = nullptr);
