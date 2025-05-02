@@ -5,11 +5,6 @@ VisualStudioVersion = 17.12.35527.113
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "高精度文件时间修改器", "高精度文件时间修改器\高精度文件时间修改器.vcxproj", "{C618D816-3B57-4187-BCE9-06028CDF7B6B}"
 EndProject
-Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "UnitTest.bak", "UnitTest1\UnitTest1.vcxproj", "{940AF7F4-83AA-435F-A475-E255A9CBB3FB}"
-	ProjectSection(ProjectDependencies) = postProject
-		{C618D816-3B57-4187-BCE9-06028CDF7B6B} = {C618D816-3B57-4187-BCE9-06028CDF7B6B}
-	EndProjectSection
-EndProject
 Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Sample-Test1", "Sample-Test1\Sample-Test1.vcxproj", "{B1672568-7A42-48A2-818A-F54CD2F3E3E1}"
 EndProject
 Global
@@ -22,10 +17,6 @@ Global
 		{C618D816-3B57-4187-BCE9-06028CDF7B6B}.Debug|x64.Build.0 = Debug|x64
 		{C618D816-3B57-4187-BCE9-06028CDF7B6B}.Release|x64.ActiveCfg = Release|x64
 		{C618D816-3B57-4187-BCE9-06028CDF7B6B}.Release|x64.Build.0 = Release|x64
-		{940AF7F4-83AA-435F-A475-E255A9CBB3FB}.Debug|x64.ActiveCfg = Debug|x64
-		{940AF7F4-83AA-435F-A475-E255A9CBB3FB}.Debug|x64.Build.0 = Debug|x64
-		{940AF7F4-83AA-435F-A475-E255A9CBB3FB}.Release|x64.ActiveCfg = Release|x64
-		{940AF7F4-83AA-435F-A475-E255A9CBB3FB}.Release|x64.Build.0 = Release|x64
 		{B1672568-7A42-48A2-818A-F54CD2F3E3E1}.Debug|x64.ActiveCfg = Debug|x64
 		{B1672568-7A42-48A2-818A-F54CD2F3E3E1}.Debug|x64.Build.0 = Debug|x64
 		{B1672568-7A42-48A2-818A-F54CD2F3E3E1}.Release|x64.ActiveCfg = Release|x64
