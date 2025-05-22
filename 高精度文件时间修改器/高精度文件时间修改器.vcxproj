@@ -92,7 +92,7 @@
   <ItemGroup>
     <QtRcc Include="QtWidgetsApplication.qrc" />
     <QtUic Include="QtWidgetsApplication.ui" />
-    <ClInclude Include="QtWidgetsApplication.h" />
+    <QtMoc Include="QtWidgetsApplication.h" />
     <ClCompile Include="QtWidgetsApplication.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
