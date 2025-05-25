@@ -27,6 +27,5 @@ using namespace std;
 				void Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3();
 
 			protected:
-				bool Du_2_Qv_3_Wen_2_Jian_4_Shi_2_Jian_1(QRadioButton*, std::function<BOOL(const FILETIME*, LPFILETIME)> Zhuan_3_Huan_4_Fang_1_Shi_4);
 		}
 ;
