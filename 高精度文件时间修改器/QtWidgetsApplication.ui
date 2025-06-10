@@ -16,119 +16,131 @@
   <widget class="QWidget" name="centralWidget">
    <layout class="QVBoxLayout" name="verticalLayout">
     <item>
-     <widget class="QWidget" name="Mian_4_Ban_3" native="true">
-      <layout class="QVBoxLayout" name="verticalLayout_2">
-       <item>
-        <layout class="QHBoxLayout" name="Wen_2_Jian_4_Xvan_3_Ze_2_Mian_4_Ban_3">
-         <item>
-          <widget class="QLineEdit" name="Lu_4_Jing_4_Kuang_1"/>
-         </item>
-         <item>
-          <widget class="QPushButton" name="Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3">
-           <property name="sizePolicy">
-            <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
-             <horstretch>0</horstretch>
-             <verstretch>0</verstretch>
-            </sizepolicy>
-           </property>
+     <layout class="QHBoxLayout" name="Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Ban_3">
+      <item>
+       <widget class="QPushButton" name="Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string>选择文件夹...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="Lu_4_Jing_4_Kuang_1"/>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Du_2_Qv_3_An_4_Niu_3">
+        <property name="text">
+         <string>读取</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Bao_3_Cun_2_An_4_Niu_3">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string>保存</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_3">
+      <item>
+       <widget class="QLabel" name="Li_4_Fa_3_Xian_3_Shi_4">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string>（天文定标，格里高利历）</string>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignCenter</set>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QGroupBox" name="Shi_2_Ke_4_Zhi_4_Xvan_3_Zhe_2_Lan_2">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="MinimumExpanding" vsizetype="Preferred">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="title">
+         <string>时区：</string>
+        </property>
+        <layout class="QHBoxLayout" name="horizontalLayout_2">
+         <item alignment="Qt::AlignmentFlag::AlignLeft">
+          <widget class="QRadioButton" name="Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
            <property name="text">
-            <string>选择文件夹...</string>
+            <string>格林尼治时（ＵＴＣ）</string>
+           </property>
+          </widget>
+         </item>
+         <item alignment="Qt::AlignmentFlag::AlignLeft">
+          <widget class="QRadioButton" name="Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
+           <property name="text">
+            <string>本地时</string>
+           </property>
+          </widget>
+         </item>
+         <item alignment="Qt::AlignmentFlag::AlignLeft">
+          <widget class="QRadioButton" name="Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3">
+           <property name="text">
+            <string>自定义时区：</string>
            </property>
           </widget>
          </item>
          <item>
-          <widget class="QPushButton" name="Du_2_Qv_3_An_4_Niu_3">
-           <property name="text">
-            <string>读取</string>
+          <widget class="QComboBox" name="Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3">
+           <property name="sizePolicy">
+            <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+             <horstretch>0</horstretch>
+             <verstretch>0</verstretch>
+            </sizepolicy>
            </property>
           </widget>
          </item>
         </layout>
-       </item>
-       <item>
-        <layout class="QHBoxLayout" name="horizontalLayout_3">
-         <item>
-          <widget class="QLabel" name="Li_4_Fa_3_Xian_3_Shi_4">
-           <property name="sizePolicy">
-            <sizepolicy hsizetype="Preferred" vsizetype="Preferred">
-             <horstretch>0</horstretch>
-             <verstretch>0</verstretch>
-            </sizepolicy>
-           </property>
-           <property name="text">
-            <string>（天文定标，格里高利历）</string>
-           </property>
-           <property name="alignment">
-            <set>Qt::AlignmentFlag::AlignCenter</set>
-           </property>
-          </widget>
-         </item>
-         <item>
-          <widget class="QGroupBox" name="Shi_2_Ke_4_Zhi_4_Xvan_3_Zhe_2_Lan_2">
-           <property name="sizePolicy">
-            <sizepolicy hsizetype="MinimumExpanding" vsizetype="Preferred">
-             <horstretch>0</horstretch>
-             <verstretch>0</verstretch>
-            </sizepolicy>
-           </property>
-           <property name="title">
-            <string>时区：</string>
-           </property>
-           <layout class="QHBoxLayout" name="horizontalLayout_2">
-            <item alignment="Qt::AlignmentFlag::AlignLeft">
-             <widget class="QRadioButton" name="Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
-              <property name="text">
-               <string>格林尼治时（ＵＴＣ）</string>
-              </property>
-             </widget>
-            </item>
-            <item alignment="Qt::AlignmentFlag::AlignLeft">
-             <widget class="QRadioButton" name="Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3">
-              <property name="text">
-               <string>本地时</string>
-              </property>
-             </widget>
-            </item>
-            <item alignment="Qt::AlignmentFlag::AlignLeft">
-             <widget class="QRadioButton" name="Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3">
-              <property name="text">
-               <string>自定义时区：</string>
-              </property>
-             </widget>
-            </item>
-            <item>
-             <widget class="QComboBox" name="Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3">
-              <property name="sizePolicy">
-               <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
-                <horstretch>0</horstretch>
-                <verstretch>0</verstretch>
-               </sizepolicy>
-              </property>
-             </widget>
-            </item>
-           </layout>
-          </widget>
-         </item>
-        </layout>
-       </item>
-      </layout>
-     </widget>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QPushButton" name="Jie_3_Xie_3_Bao_3_Hu_4_An_4_Niu_3">
+        <property name="text">
+         <string>选中项解除写保护</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Shang_4_Xie_3_Bao_3_Hu_4_An_4_Niu_3">
+        <property name="text">
+         <string>选中项设上写保护</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
     </item>
     <item>
      <widget class="QTableWidget" name="Wen_2_Jian_4_Shi_2_Jian_1_Biao_3"/>
-    </item>
-    <item>
-     <widget class="QPushButton" name="Bao_3_Cun_2_An_4_Niu_3">
-      <property name="sizePolicy">
-       <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
-        <horstretch>0</horstretch>
-        <verstretch>0</verstretch>
-       </sizepolicy>
-      </property>
-      <property name="text">
-       <string>保存文件时间戳信息</string>
-      </property>
-     </widget>
     </item>
    </layout>
   </widget>
@@ -155,13 +167,11 @@
  <layoutdefault spacing="6" margin="11"/>
  <tabstops>
   <tabstop>Lu_4_Jing_4_Kuang_1</tabstop>
-  <tabstop>Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3</tabstop>
   <tabstop>Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Ben_3_Di_4_Shi_2_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3</tabstop>
   <tabstop>Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3</tabstop>
   <tabstop>Wen_2_Jian_4_Shi_2_Jian_1_Biao_3</tabstop>
-  <tabstop>Bao_3_Cun_2_An_4_Niu_3</tabstop>
  </tabstops>
  <resources>
   <include location="QtWidgetsApplication.qrc"/>
