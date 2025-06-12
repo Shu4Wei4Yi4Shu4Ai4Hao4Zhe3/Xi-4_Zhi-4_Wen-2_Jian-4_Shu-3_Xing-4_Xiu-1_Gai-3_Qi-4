@@ -26,6 +26,5 @@ using namespace std;
 			private slots:
 				void Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3();
 
-			protected:
 		}
 ;

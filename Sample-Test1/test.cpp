@@ -7,7 +7,16 @@ TEST(TestCaseName, TestName) {
 
 #include "../高精度文件时间修改器/QtWidgetsApplication.cpp"
 	void Jin_4_Wei_4_Hou_4_Yve_4_Ri_4_Tong_2(LONGLONG Jing_4_Wei_4_Qian_2_Yve_4,LONGLONG Jing_4_Wei_4_Qian_2_Ri_4,LONGLONG Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Yve_4,LONGLONG Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Ri_4)
-{EXPECT_EQ(Yi_3_Ta_1_Jin_4_Wei_4_Hou_4_Zong_3_Yve_4_He_2_Ri_4(Jing_4_Wei_4_Qian_2_Yve_4, Jing_4_Wei_4_Qian_2_Ri_4) , make_pair(Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Yve_4,Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Ri_4));}
+{
+	Ri_4_Wei_4_Te_4_Shu_1_Shu_1_Ru_4_Kuang_1 Ri_4_Wei_4_Kuang_1_Yang_4_Ben_3=Ri_4_Wei_4_Te_4_Shu_1_Shu_1_Ru_4_Kuang_1();
+			EXPECT_EQ
+		(
+			Ri_4_Wei_4_Kuang_1_Yang_4_Ben_3.Zong_3_Yve_4_Yv_3_Ri_4_Jin_4_Tui_4_Wei_4(false,Jing_4_Wei_4_Qian_2_Yve_4, Jing_4_Wei_4_Qian_2_Ri_4)
+		,
+			make_pair(Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Yve_4,Can_1_Zhao_4_Jing_4_Wei_4_Hou_4_Ri_4)
+		)
+	;
+}
 	TEST(Yi_3_Ta_1_Jin_4_Wei_4_Hou_4_Zong_3_Yve_4_He_2_Ri_4_Test,Zheng_4_Ping_2_Nian_2_Bu_2_Jin_4_Wei_4)
 {
 	Jin_4_Wei_4_Hou_4_Yve_4_Ri_4_Tong_2(1,0,1,0);
