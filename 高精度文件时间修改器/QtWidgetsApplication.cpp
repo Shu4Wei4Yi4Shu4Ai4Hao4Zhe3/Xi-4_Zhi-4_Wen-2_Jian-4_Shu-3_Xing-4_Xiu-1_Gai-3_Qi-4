@@ -15,12 +15,104 @@
 	while (0 < Ci_4_Fang_1_Shu_4) { Bei_4_Ci_4_Fang_1_Zhi_2*=Bei_4_Ci_4_Fang_1;Ci_4_Fang_1_Shu_4--; }
 	return Bei_4_Ci_4_Fang_1_Zhi_2;
 	}
-	template <typename Yi_1_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2,typename Er_4_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2>
-		pair<Yi_1_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2,Er_4_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2>
-			(*Gou_4_Zao_4_Shuang_1_Xiang_4_Bian_4_Huan_4())
-			(bool Zhuan_3_Huan_4_Fang_1_Xiang_4,pair<Yi_1_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2,Er_4_Hao_4_She_4_Zhuan_3_Shu_4_Jv_4_Lei_4_Xing_2>)
-{
-}//对编解码器和计算科学中支持逆演模拟之类任务的抽像
+//对编解码器和计算科学中支持逆演模拟之类任务抽像的代码开始
+class Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2 {};
+	class Shuang_1_Xiang_4_Bian_4_Huan_4
+		{
+			public:
+				virtual Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2 Bian_4_Huan_4_Fang_1_Shi_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2) = 0;
+		}
+;
+short Fu_2_Hao_4_Dan_1_Wei_4_Zhi_2(bool Zhi_4_Hao_4) { return Zhi_4_Hao_4 ? -1 : 1; }
+	class Xi_4_Lie_4_Shuang_1_Xiang_4_Bian_4_Huan_4_De_1_Zhi_2_Xing_2:public Shuang_1_Xiang_4_Bian_4_Huan_4
+		{
+			short Xi_4_Lie_4_Bian_4_Huan_4_Shu_4;
+			Shuang_1_Xiang_4_Bian_4_Huan_4* Xi_4_Lie_4_Shuang_1_Xiang_4_Bian_4_Huan_4;
+				Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2 Bian_4_Huan_4_Fang_1_Shi_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2 Bian_4_Huan_4_Shu_1_Ru_4)override
+			{
+					for
+					(
+						short Cao_1_Zuo_4_Hao_4= Zhuan_3_Huan_4_Fang_1_Xiang_4?Xi_4_Lie_4_Bian_4_Huan_4_Shu_4-1:0
+					;
+						Zhuan_3_Huan_4_Fang_1_Xiang_4?Cao_1_Zuo_4_Hao_4<Xi_4_Lie_4_Bian_4_Huan_4_Shu_4:0<=Cao_1_Zuo_4_Hao_4
+					;
+						Cao_1_Zuo_4_Hao_4 += Fu_2_Hao_4_Dan_1_Wei_4_Zhi_2(Zhuan_3_Huan_4_Fang_1_Xiang_4)
+					)
+				Bian_4_Huan_4_Shu_1_Ru_4=Xi_4_Lie_4_Shuang_1_Xiang_4_Bian_4_Huan_4[Cao_1_Zuo_4_Hao_4].Bian_4_Huan_4_Fang_1_Shi_4(Zhuan_3_Huan_4_Fang_1_Xiang_4,Bian_4_Huan_4_Shu_1_Ru_4);
+				return Bian_4_Huan_4_Shu_1_Ru_4;
+			}
+			public:
+					Xi_4_Lie_4_Shuang_1_Xiang_4_Bian_4_Huan_4_De_1_Zhi_2_Xing_2(short Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4,Shuang_1_Xiang_4_Bian_4_Huan_4* Zhi_3_Ding_4_Xi_4_Lie_4_Bian_4_Huan_4)
+				{
+					Xi_4_Lie_4_Bian_4_Huan_4_Shu_4 = Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4;
+					Xi_4_Lie_4_Shuang_1_Xiang_4_Bian_4_Huan_4=Zhi_3_Ding_4_Xi_4_Lie_4_Bian_4_Huan_4;
+				}
+		}
+;
+	template <typename Shu_4_Lei_4_Xing_2> class Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4:Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Zhi_2
+		{
+			public:
+				Shu_4_Lei_4_Xing_2 Shu_4_Zhi_2;
+					Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4(Shu_4_Lei_4_Xing_2 Zhi_3_Ding_4_Shu_4)
+				{
+					Shu_4_Zhi_2 = Zhi_3_Ding_4_Shu_4;
+				}
+		}
+;/*被禁用代码：
+	template <typename Chu_1_Ru_4_Lei_4_Xing_2> class Ke_3_Ni_4_Jia_1:public Shuang_1_Xiang_4_Bian_4_Huan_4<Chu_1_Ru_4_Lei_4_Xing_2>
+		{
+			Chu_1_Ru_4_Lei_4_Xing_2 Cha_1_Liang_4;
+				Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4<Chu_1_Ru_4_Lei_4_Xing_2> Bian_4_Huan_4_Fang_1_Shi_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4<Chu_1_Ru_4_Lei_4_Xing_2> Bei_4_Jia_1_Xin_4_Chu_4_Li_3_Shu_4)override
+			{
+					return
+							Ke_3_Shuang_1_Xiang_4_Bian_4_Huan_4_Shu_4
+						(
+								Bei_4_Jia_1_Xin_4_Chu_4_Li_3_Shu_4.Shu_4_Zhi_2
+							+
+								Cha_1_Liang_4*Fu_2_Hao_4_Dan_1_Wei_4_Zhi_2(Zhuan_3_Huan_4_Fang_1_Xiang_4)
+						)
+				;
+			}
+			public:
+				Ke_3_Ni_4_Jia_1(Chu_1_Ru_4_Lei_4_Xing_2 Cha_1_Zhi_2) { Cha_1_Liang_4 = Cha_1_Zhi_2; }
+		}
+;
+	template <typename Chu_1_Ru_4_Lei_4_Xing_2> class Ke_3_Ni_4_Bu_3_Mo_2_Cheng_2_Fa_3 :public Shuang_1_Xiang_4_Bian_4_Huan_4<Chu_1_Ru_4_Lei_4_Xing_2>
+		{
+			Chu_1_Ru_4_Lei_4_Xing_2 Cheng_2_Chu_2_Shu_4;
+				Chu_1_Ru_4_Lei_4_Xing_2 Bian_4_Huan_4_Fang_1_Shi_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, Chu_1_Ru_4_Lei_4_Xing_2 Bei_4_Bi_3_Li_4_Yvn_4_Suan_4_Shu_4)override
+			{
+					auto
+							Chu_2_Yvn_4_Suan_4_Jie_2_Guo_3
+						=
+								Fan_3_Yv_2_Shu_4_Zong_3_Xiang_4_Xia_4_Qv_3_Zheng_3_Chu_2_Fa_3
+							(Bei_4_Bi_3_Li_4_Yvn_4_Suan_4_Shu_4,Cheng_2_Chu_2_Shu_4)
+				;
+					return
+							make_pair
+						(
+								Zhuan_3_Huan_4_Fang_1_Xiang_4
+							?
+								Bei_4_Bi_3_Li_4_Yvn_4_Suan_4_Shu_4.first+Chu_2_Yvn_4_Suan_4_Jie_2_Guo_3.first
+							:
+								0
+						,
+								Zhuan_3_Huan_4_Fang_1_Xiang_4
+							?
+								Chu_2_Yvn_4_Suan_4_Jie_2_Guo_3.second
+							:
+									Bei_4_Bi_3_Li_4_Yvn_4_Suan_4_Shu_4.first*Cheng_2_Chu_2_Shu_4
+								+
+									Bei_4_Bi_3_Li_4_Yvn_4_Suan_4_Shu_4.second
+						)
+				;
+			}
+			public:
+					Ke_3_Ni_4_Bu_3_Mo_2_Cheng_2_Fa_3(Chu_1_Ru_4_Lei_4_Xing_2 Bi_3_Li_4_Zhi_2)
+				{ Cheng_2_Chu_2_Shu_4 = Bi_3_Li_4_Zhi_2; }
+		}
+;*/
+//此类抽像的代码结束
 	const int
 			Ban_4_Tian_1_Xiao_3_Shi_2_Shu_4=12
 		,
@@ -130,6 +222,8 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 					;
 				}
 			public:
+				virtual void Ji_1_Yi_2_She_4_Zhi_2(int An_4_Ji_1_Zhi_3_Ding_4_Zhi_2) { setValue(An_4_Ji_1_Zhi_3_Ding_4_Zhi_2); }
+				virtual long Ji_1_Yi_2_Zhi_2() { return value(); }
 				bool Kong_1_Zhi_4,Zai_4_Zui_4_Cu_1_Te_4_Shu_1_Dan_1_Wei_4_Yi_3_Hou_4,Zai_4_Zui_4_Cu_1_Te_4_Shu_1_Dan_1_Wei_4_Hou_4;
 				Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1* Geng_4_Xi_4_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1=NULL;
 				virtual bool Gai_1_Li_4_Du_4_Dan_1_Wei_4_Bu_4_Wei_2_Ling_2(){return 0!=value();}
@@ -163,12 +257,12 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 					Bian_1_Ji_2_Qian_2_Yvan_2_Ben_3_Zhi_2 = Dang_1_Qian_2_Ben_3_Kuang_1_Zhi_2;
 					return Dang_1_Qian_2_Ben_3_Kuang_1_Zhi_2;
 				}
-					virtual ULONGLONG Shuang_1_Xiang_4_She_4_Dang_1_Qian_2_Kuang_1_Zhuan_3_Huan_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, ULONGLONG She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2,short Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2,short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)
+					virtual ULONGLONG Shuang_1_Xiang_4_She_4_Dang_1_Qian_2_Kuang_1_Zhuan_3_Huan_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, ULONGLONG She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2,short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)
 				{
 						if(!Zhuan_3_Huan_4_Fang_1_Xiang_4)
-							She_4_Du_2_Qv_3_Dao_4_De_1_Zhi_2(She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2*Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3+Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2)
+							She_4_Du_2_Qv_3_Dao_4_De_1_Zhi_2(She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2*Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)
 					;
-					return She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2 - static_cast<LONGLONG>(Xv_1_Bao_3_Cun_2_De_1_Zhi_2()-Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2)/Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3*(Zhuan_3_Huan_4_Fang_1_Xiang_4?-1:1);
+					return She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2 - static_cast<LONGLONG>(Xv_1_Bao_3_Cun_2_De_1_Zhi_2())/Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3*(Zhuan_3_Huan_4_Fang_1_Xiang_4?-1:1);
 				}
 					void She_4_Xie_3_Bao_3_Hu_4(bool Xie_3_Bao_3_Hu_4_She_4_Zhi_4)
 				{ setDisabled(Xie_3_Bao_3_Hu_4_She_4_Zhi_4&&Bian_1_Ji_2_Qian_2_Yvan_2_Ben_3_Zhi_2==value()); }
@@ -290,7 +384,7 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 				;
 			}
 				virtual pair<LONGLONG,LONGLONG> Fan_4_Jin_4_Tui_4_Wei_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, LONGLONG Rao_4_Shu_4, LONGLONG Mo_2_Yv_2_Shu_4, short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)
-			{
+			{//待重构双向变换所在
 					auto
 							Chu_2_Yvn_4_Suan_4_Jie_2_Guo_3
 						=
@@ -304,85 +398,91 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 						,
 								Zhuan_3_Huan_4_Fang_1_Xiang_4
 							?
-											Rao_4_Shu_4
-										*
-											(
-													(static_cast<long>(Shu_4_Zhi_2_Shang_4_Jie_4)-Shu_4_Zhi_2_Xia_4_Xian_4)
-												/
-													Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3
-											)
-									+
-										Mo_2_Yv_2_Shu_4/Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3
+										Rao_4_Shu_4
+									*
+										(
+												(static_cast<long>(Shu_4_Zhi_2_Shang_4_Jie_4)-Shu_4_Zhi_2_Xia_4_Xian_4)
+											/
+												Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3
+										)
+								+
+									Mo_2_Yv_2_Shu_4/Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3
 							:
 								Chu_2_Yvn_4_Suan_4_Jie_2_Guo_3.second*Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3
 						)
 				;
 			}
+				long Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4(short Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4, Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1 * Bei_4_Qv_3_Zhi_2_Kuang_1)
+			{
+					Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
+						*
+								Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1
+							=
+								dynamic_cast<Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1 *>(Bei_4_Qv_3_Zhi_2_Kuang_1)
+				;
+				if (NULL == Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1)return 0;
+					Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1
+						* Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1=Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
+				;
+					return
+							0<Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4
+						?
+								(
+												Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4
+											(Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4-1, Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1)
+										-
+											(
+														Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1->Zai_4_Zui_4_Cu_1_Te_4_Shu_1_Dan_1_Wei_4_Yi_3_Hou_4
+													&&
+														!Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1->Zai_4_Zui_4_Cu_1_Te_4_Shu_1_Dan_1_Wei_4_Hou_4
+												?
+													1
+												:
+													0
+											)
+									+
+										Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1->Ji_1_Yi_2_Zhi_2()
+								)
+							*
+								(Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Shu_4_Zhi_2_Shang_4_Jie_4-Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Shu_4_Zhi_2_Xia_4_Xian_4)
+						:
+							0
+				;
+			}
+			bool Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1;
 				void Kua_4_Shi_2_Jian_1_Dan_1_Wei_4_Jin_4_Wei_4()
 			{
-				short Geng_4_Cu_1_Lin_2_Kuang_1_Ji_1_Zhi_2=0;
-					try
+					if(Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1)
 				{
-					auto Cu_1_Lin_2_Kuang_1= dynamic_cast<Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1*>(Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1);
-						if(NULL!=Cu_1_Lin_2_Kuang_1)
-								Geng_4_Cu_1_Lin_2_Kuang_1_Ji_1_Zhi_2
-							=
-								Cu_1_Lin_2_Kuang_1->Shu_4_Zhi_2_Xia_4_Xian_4
+						long
+									Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2
+								=
+									Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4(Fan_4_Jin_4_Wei_4_Suo_3_Xv_1_Kuang_1_Zhi_2_Shen_1_Du_4,Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1)
+							,
+									Zong_3_Xiang_1_Guan_1_Gao_1_Wei_4_Kuang_1_Zhi_2
+								=
+										Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2+Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->Ji_1_Yi_2_Zhi_2()
 					;
+						auto
+								Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2
+							=
+									Fan_4_Jin_4_Tui_4_Wei_4
+								(false,Zong_3_Xiang_1_Guan_1_Gao_1_Wei_4_Kuang_1_Zhi_2, Ji_1_Yi_2_Zhi_2(), 1)
+					;
+					Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->Ji_1_Yi_2_She_4_Zhi_2(Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2.first-Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2);
+					Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1 = false;
+					Ji_1_Yi_2_She_4_Zhi_2(Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2.second);
+					Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1 = true;
 				}
-					catch(...){}
-					int
-								Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2
-							=
-								Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4(0,Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1)
-						,
-								Zong_3_Xiang_1_Guan_1_Gao_1_Wei_4_Kuang_1_Zhi_2
-							=
-									Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2+Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->value()
-								-
-									Geng_4_Cu_1_Lin_2_Kuang_1_Ji_1_Zhi_2
-				;
-					auto
-							Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2
-						=
-							Fan_4_Jin_4_Tui_4_Wei_4(false,Zong_3_Xiang_1_Guan_1_Gao_1_Wei_4_Kuang_1_Zhi_2,static_cast<long>(value())-Shu_4_Zhi_2_Xia_4_Xian_4,1)
-				;
-				Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->setValue(Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2.first+Geng_4_Cu_1_Lin_2_Kuang_1_Ji_1_Zhi_2);
-				setValue(Kua_4_Dan_1_Wei_4_Jin_4_Wei_4_She_4_Ji_2_Zhi_2.second+Shu_4_Zhi_2_Xia_4_Xian_4-Suo_3_Xv_1_Fei_1_Lin_2_Kuang_1_Dui_4_Ying_4_Zhi_2);
 			}
 			protected:
-					int Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4(short Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4, Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1 * Bei_4_Qv_3_Zhi_2_Kuang_1)
-				{
-						Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
-							*
-									Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1
-								=
-									dynamic_cast<Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1 *>(Bei_4_Qv_3_Zhi_2_Kuang_1)
-					;
-					if (NULL == Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1)return 0;
-						Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1
-							* Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1=Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
-					;
-						return
-								0<Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4
-							?
-									(
-														Qv_3_Fei_1_Lin_2_Gao_1_Wei_4_Kuang_1_Dai_4_Biao_4_Yve_4_Hao_4
-													(Sheng_4_Yv_2_Xv_1_Qv_3_Kuang_1_Shu_4-1, Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1)
-										+
-													Dang_1_Qian_2_Gao_1_Lin_2_Kuang_1
-												->
-													value
-											()
-									)
-								*
-									(Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Shu_4_Zhi_2_Shang_4_Jie_4-Ke_3_Jin_4_Bei_4_Qv_3_Zhi_2_Kuang_1->Shu_4_Zhi_2_Xia_4_Xian_4)
-							:
-								0
-					;
-				}
 				short Fan_4_Jin_4_Wei_4_Suo_3_Xv_1_Kuang_1_Zhi_2_Shen_1_Du_4=0;
 			public:
+					void Ji_1_Yi_2_She_4_Zhi_2(int An_4_Ji_1_Zhi_3_Ding_4_Zhi_2)override
+				{
+					return setValue(An_4_Ji_1_Zhi_3_Ding_4_Zhi_2+Shu_4_Zhi_2_Xia_4_Xian_4);
+				}
+				long Ji_1_Yi_2_Zhi_2()override { return value()-Shu_4_Zhi_2_Xia_4_Xian_4; }
 				Dan_1_Wei_4_Zhi_4_Shu_1_Ru_4_Kuang_1* Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1;
 				int Shu_4_Zhi_2_Xia_4_Xian_4,Shu_4_Zhi_2_Shang_4_Jie_4;
 					void Gen_1_Jv_4_Zheng_4_Fu_4_Shua_1_Xin_1_Qian_2_Dao_3_Lin_2_She_4_Zhi_4()override
@@ -391,8 +491,9 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 						Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1->Gen_1_Jv_4_Zheng_4_Fu_4_Shua_1_Xin_1_Qian_2_Dao_3_Lin_2_She_4_Zhi_4();
 					else Jin_3_Xiang_4_Xi_1_Shua_1_Xin_1_Gao_1_Wei_4_Tian_2_Lin_2_She_4_Zhi_4();
 				}
-					ULONGLONG Shuang_1_Xiang_4_She_4_Dang_1_Qian_2_Kuang_1_Zhuan_3_Huan_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, ULONGLONG She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2, short Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2, short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)override
+					ULONGLONG Shuang_1_Xiang_4_She_4_Dang_1_Qian_2_Kuang_1_Zhuan_3_Huan_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, ULONGLONG She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2,  short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)override
 				{
+					Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1 = false;
 						auto
 								Jin_4_Tui_4_Wei_4_Hou_4_Jie_2_Guo_3
 							=
@@ -408,9 +509,7 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 								,
 										Zhuan_3_Huan_4_Fang_1_Xiang_4
 									?
-											Xv_1_Bao_3_Cun_2_De_1_Zhi_2()-Shu_4_Zhi_2_Xia_4_Xian_4
-										-
-											Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2
+										Xv_1_Bao_3_Cun_2_De_1_Zhi_2()-Shu_4_Zhi_2_Xia_4_Xian_4
 									:
 										She_4_Zhuan_3_Shi_2_Jian_1_Chuo_1_Zhi_2
 								,
@@ -420,11 +519,10 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 						if (!Zhuan_3_Huan_4_Fang_1_Xiang_4)
 								She_4_Du_2_Qv_3_Dao_4_De_1_Zhi_2
 							(
-									Jin_4_Tui_4_Wei_4_Hou_4_Jie_2_Guo_3.second +Shu_4_Zhi_2_Xia_4_Xian_4
-								+
-									Ling_2_Dian_3_Xiang_1_Guan_1_Pian_1_Yi_2
+								Jin_4_Tui_4_Wei_4_Hou_4_Jie_2_Guo_3.second +Shu_4_Zhi_2_Xia_4_Xian_4
 							)
 					;
+					Bu_1_Zai_4_Fu_4_Jie_3_Xi_1_Dao_4_De_1_Zhi_2_Zhong_1 = true;
 						return
 								Zhuan_3_Huan_4_Fang_1_Xiang_4
 							?
@@ -463,10 +561,13 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 	LONGLONG Nian_2_Zong_3_Yve_4_Hao_4(LONGLONG Nian_2)
 {return Nian_2 * Nian_2_Ci_4_Dan_1_Wei_4_Shu_4;}
 	bool Zheng_3_Mou_2_Zhou_1_Qi_1(short Bei_4_Pan_4_Zheng_3_Zhou_1_Qi_1_Shu_4,short Zhou_1_Qi_1_Chang_2_Du_4)
-{ return 0 == Bei_4_Pan_4_Zheng_3_Zhou_1_Qi_1_Shu_4 % Zhou_1_Qi_1_Chang_2_Du_4; }
-	int DaysOfMonth(int year, int month)
 {
-	int Li_4_Fa_3_Te_4_Shu_1_Zhou_1_Qi_1=4;
+	short Tiao_2_Shi_4_Yong_4=Bei_4_Pan_4_Zheng_3_Zhou_1_Qi_1_Shu_4 % Zhou_1_Qi_1_Chang_2_Du_4;
+	return 0 == Bei_4_Pan_4_Zheng_3_Zhou_1_Qi_1_Shu_4 % Zhou_1_Qi_1_Chang_2_Du_4;
+}
+	LONGLONG DaysOfMonth(LONGLONG year, LONGLONG month)
+{
+	short Li_4_Fa_3_Te_4_Shu_1_Zhou_1_Qi_1=4;
 		auto
 				Nian_2_Zheng_3_Mou_2_Zhou_1_Qi_1
 			=
@@ -492,9 +593,9 @@ HANDLE Bei_4_Cao_1_Zuo_4_Wen_2_Jian_4;
 				)
 	;
 }//计算某个月份有几天。
-	int DaysOf_Zong_3_Month(int Zong_3_month)
+	LONGLONG DaysOf_Zong_3_Month(LONGLONG Zong_3_month)
 {
-	pair<int,int> Nian_2_Yve_4=Fan_3_Yv_2_Shu_4_Zong_3_Xiang_4_Xia_4_Qv_3_Zheng_3_Chu_2_Fa_3(Zong_3_month, Nian_2_Ci_4_Dan_1_Wei_4_Shu_4);
+	auto Nian_2_Yve_4=Fan_3_Yv_2_Shu_4_Zong_3_Xiang_4_Xia_4_Qv_3_Zheng_3_Chu_2_Fa_3(Zong_3_month, Nian_2_Ci_4_Dan_1_Wei_4_Shu_4);
 	return DaysOfMonth(Nian_2_Yve_4.first, Nian_2_Yve_4.second);
 }//计算某个总月有几天。
 const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
@@ -541,11 +642,12 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 				:
 					static_cast<Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1*>(Dang_1_Qian_2_Dai_4_Bao_3_Cun_2_Kuang_1)->Geng_4_Cu_1_Lin_2_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
 		)
-	{
+	{//待重构双向变换所在
 			if (!Zhuan_3_Huan_4_Fang_1_Xiang_4)
 		{
 			Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4++;
 			Sheng_4_Yv_2_Pai_2_Chu_4_Gao_1_Wei_4_Kuang_1_Shu_4++;
+			Zhuan_3_Huan_4_Zhong_1_Shi_2_Jian_1_Zhi_2 += (4 == Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4 ? 16 + 1 : 0);
 		}
 			if(0>=Sheng_4_Yv_2_Pai_2_Chu_4_Gao_1_Wei_4_Kuang_1_Shu_4&&-6<Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4)
 		{
@@ -557,8 +659,6 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 					,
 						Zhuan_3_Huan_4_Zhong_1_Shi_2_Jian_1_Zhi_2
 					,
-						(4 == Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4 ? 16 + 1 : 0)
-					,
 						( -5 == Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4 ? 100 : 1)
 					)
 			;
@@ -566,6 +666,7 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 		Gai_1_Tiao_2_Mu_4_Ke_3_Xie_3=Gai_1_Tiao_2_Mu_4_Ke_3_Xie_3||Dang_1_Qian_2_Dai_4_Bao_3_Cun_2_Kuang_1->isEnabled();
 			if(Zhuan_3_Huan_4_Fang_1_Xiang_4)
 		{
+			Zhuan_3_Huan_4_Zhong_1_Shi_2_Jian_1_Zhi_2 -= (4 == Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4 ? 16 + 1 : 0);
 			Sheng_4_Yv_2_Pai_2_Chu_4_Gao_1_Wei_4_Kuang_1_Shu_4--;
 			Sheng_4_Yv_2_Gao_1_Wei_4_Kuang_1_Shu_4--;
 		}
@@ -648,7 +749,7 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 							std::function<BOOL(const FILETIME*, LPFILETIME)> Dui_4_Ying_4_Zhuan_3_Huan_4_Fang_1_Shi_4;
 						}
 							Niu_3_Yv_3_Zhuan_3_Huan_4_Fang_1_Shi_4_Dui_4_Ying_4_Biao_3[Zhuan_3_Huan_4_Fang_1_Shi_4_Niu_3_Shu_4]
-						=
+						=//待重构双向变换所在
 							{
 								{
 									ui.Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3
@@ -813,13 +914,13 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 			Xiang_4_Xiao_3_Guo_2_Ji_4_Dan_1_Wei_4_Chang_2_Mu_4_Ci_2_Tou_2[Guo_2_Ji_4_Dan_1_Wei_4_Ci_2_Tou_2_Chang_2_Mu_4_Shu_4] = {"毫","微","纳","皮","飞","阿","仄","幺"}
 ;
 	class Ri_4_Wei_4_Te_4_Shu_1_Shu_1_Ru_4_Kuang_1: public Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1
-	{
+		{
 				pair<LONGLONG, LONGLONG> Fan_4_Jin_4_Tui_4_Wei_4(bool Zhuan_3_Huan_4_Fang_1_Xiang_4, LONGLONG Yve_4_Fen_4_Hao_4, LONGLONG Ri_4_Fen_4_Hao_4, short Jin_1_Du_4_Da_2_Kuang_1_Guan_1_Xi_3)override
-			{
+			{//待重构双向变换所在
 				short Jin_4_Wei_4_Xv_1_Yao_4=0;
 					do
 				{
-					auto Dang_1_Qian_2_Yve_4_Tian_1_Shu_4 = [&]() {return DaysOf_Zong_3_Month(Yve_4_Fen_4_Hao_4);};
+					auto Dang_1_Qian_2_Yve_4_Tian_1_Shu_4 = [&]() {return DaysOf_Zong_3_Month(Yve_4_Fen_4_Hao_4+ Nian_2_Ci_4_Dan_1_Wei_4_Shu_4);};
 					const short Ke_3_Ni_4_Cao_1_Zuo_4_Shu_4=2;
 					std::function < short()> Cha_1_Liang_4[Ke_3_Ni_4_Cao_1_Zuo_4_Shu_4] = { Dang_1_Qian_2_Yve_4_Tian_1_Shu_4, []() {return -1;}};
 					LONGLONG* Dai_4_Cao_1_Zuo_4_Shu_4_Zhi_2[Ke_3_Ni_4_Cao_1_Zuo_4_Shu_4] = { &Ri_4_Fen_4_Hao_4,&Yve_4_Fen_4_Hao_4 };
@@ -858,7 +959,7 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 			}
 			public:
 					Ri_4_Wei_4_Te_4_Shu_1_Shu_1_Ru_4_Kuang_1()
-					:Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1(1,31)
+					:Fei_1_Zui_4_Cu_1_Dan_1_Wei_4_Shu_1_Ru_4_Kuang_1(1,32)
 				{
 					Fan_4_Jin_4_Wei_4_Suo_3_Xv_1_Kuang_1_Zhi_2_Shen_1_Du_4 = 3;//这里这一系列输入框的进位周期为历法最大周期的整数倍，故仅取这些输入框的用户输入值就够了。
 				}
@@ -888,7 +989,7 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 				std::function<BOOL(const FILETIME*, LPFILETIME)> Dui_4_Ying_4_Zhuan_3_Huan_4_Fang_1_Shi_4;
 			}
 				Niu_3_Yv_3_Zhuan_3_Huan_4_Fang_1_Shi_4_Dui_4_Ying_4_Biao_3[Zhuan_3_Huan_4_Fang_1_Shi_4_Niu_3_Shu_4]
-			=
+			=//待重构双向变换所在
 				{
 					{
 						ui.Ge_2_Lin_2_Ni_2_Zhi_4_Shi_2_Xvan_3_Xiang_4_Niu_3
@@ -1168,7 +1269,15 @@ const short Shi_2_Jian_1_Da_2_Gao_1_Duan_1_Chang_2_Mu_4_Kuang_1_Shu_4 = 5;
 		}//遍历时间表的列。
 			if (!Zai_4_Biao_3_Tou_2_Hang_2)
 		{
-			Shi_2_Jian_1_Chuo_1_Yv_3_Yong_4_Hu_4_Cheng_2_Xian_4_Shi_2_Jian_1_De_1_Hu_4_Zhuan_3(false, Zui_4_Xiao_3_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1, Dang_1_Qian_2_Xiang_4_Shi_2_Jian_1_Chuo_1_Zhi_2);
+					Shi_2_Jian_1_Chuo_1_Yv_3_Yong_4_Hu_4_Cheng_2_Xian_4_Shi_2_Jian_1_De_1_Hu_4_Zhuan_3
+				(
+					false
+				,
+					Zui_4_Xiao_3_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1
+				,
+					Dang_1_Qian_2_Xiang_4_Shi_2_Jian_1_Chuo_1_Zhi_2
+				)
+			;
 			Zui_4_Da_4_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1->Gen_1_Jv_4_Zheng_4_Fu_4_Shua_1_Xin_1_Qian_2_Dao_3_Lin_2_She_4_Zhi_4();
 			Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4->Dai_4_Bao_3_Cun_2_Qi_2_Zhi_2_Hang_2_Shou_3_Kuang_1 = Zui_4_Da_4_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1;
 			//被禁用代码：Ben_3_Hang_2_Dui_4_Ying_4_Shi_2_Jian_1_Chuo_1_Xiang_4_Mu_4->Tiao_2_Shi_4_Yong_4_Wei_3_Kuang_1 = Zui_4_Xiao_3_Dan_1_Wei_4_De_1_Shu_1_Ru_4_Kuang_1;//调试用
