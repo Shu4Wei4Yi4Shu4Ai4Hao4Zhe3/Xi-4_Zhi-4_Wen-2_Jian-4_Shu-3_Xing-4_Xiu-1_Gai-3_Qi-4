@@ -1,16 +1,7 @@
-﻿#include <windows.h>
-#include <iostream>
-#include <cstring>
-#include <limits>
-#include<functional>
-using namespace std;
-
-#pragma once
+﻿#pragma once
 
 #include <QtWidgets/QMainWindow>
 #include "ui_QtWidgetsApplication.h"
-#include <QtWidgets/QSpinbox>
-#include <QFileDialog>
 
 	class QtWidgetsApplication : public QMainWindow
 		{
@@ -22,9 +13,6 @@ using namespace std;
 	
 			private:
 				Ui::QtWidgetsApplicationClass ui;
-
-			private slots:
-				void Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3();
 
 		}
 ;

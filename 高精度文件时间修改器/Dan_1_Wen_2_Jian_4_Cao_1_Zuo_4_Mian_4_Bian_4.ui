@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4</class>
+ <widget class="QMainWindow" name="Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>512</width>
+    <height>256</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Ban_3">
+      <item>
+       <widget class="QPushButton" name="Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string>选择文件夹...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="Lu_4_Jing_4_Kuang_1"/>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Du_2_Qv_3_An_4_Niu_3">
+        <property name="text">
+         <string>读取</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Bao_3_Cun_2_An_4_Niu_3">
+        <property name="sizePolicy">
+         <sizepolicy hsizetype="Fixed" vsizetype="Fixed">
+          <horstretch>0</horstretch>
+          <verstretch>0</verstretch>
+         </sizepolicy>
+        </property>
+        <property name="text">
+         <string>保存</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QPushButton" name="Jie_3_Xie_3_Bao_3_Hu_4_An_4_Niu_3">
+        <property name="text">
+         <string>选中项解除写保护</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="Shang_4_Xie_3_Bao_3_Hu_4_An_4_Niu_3">
+        <property name="text">
+         <string>选中项设上写保护</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QTableWidget" name="Wen_2_Jian_4_Shi_2_Jian_1_Biao_3"/>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>512</width>
+     <height>21</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
