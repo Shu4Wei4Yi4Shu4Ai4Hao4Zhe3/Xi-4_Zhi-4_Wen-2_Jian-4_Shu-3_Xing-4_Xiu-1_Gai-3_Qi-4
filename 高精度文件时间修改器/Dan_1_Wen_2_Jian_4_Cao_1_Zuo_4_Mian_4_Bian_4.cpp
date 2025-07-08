@@ -8,7 +8,6 @@ using namespace std;
 #include "Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4.h"
 #include "ui_Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4.h"
 
-#include <QtWidgets/QSpinbox>
 #include <QFileDialog>
 
 	auto Fan_3_Yv_2_Shu_4_Zong_3_Xiang_4_Xia_4_Qv_3_Zheng_3_Chu_2_Fa_3(LONGLONG Bei_4_Chu_2_Shu_4,LONGLONG Chu_2_Shu_4)
@@ -716,6 +715,7 @@ Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4::Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mia
 	Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3 = Zhi_3_Ding_4_Zi_4_Ding_4_Yi_4_Shi_2_Qv_1_Xvan_3_Xiang_4_Niu_3;
 	Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3 = Zhi_3_Ding_4_Zhe_2_Die_2_Shi_2_Qv_1_Lie_4_Biao_3;
     ui->setupUi(this);
+	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3 = ui->Wen_2_Jian_4_Shi_2_Jian_1_Biao_3;
 			connect
 		(
 			ui->Wen_2_Jian_4_Xvan_3_Ze_2_An_4_Niu_3
@@ -991,7 +991,6 @@ Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4::~Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mi
 ;
 	void Dan_1_Wen_2_Jian_4_Cao_1_Zuo_4_Mian_4_Bian_4::Sheng_1_Cheng_2_Shi_2_Jian_1_Biao_3()
 {
-	QTableWidget* Wen_2_Jian_4_Shi_2_Jian_1_Biao_3 = ui->Wen_2_Jian_4_Shi_2_Jian_1_Biao_3;
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->clear();
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setRowCount(0);
 	Wen_2_Jian_4_Shi_2_Jian_1_Biao_3->setColumnCount(0);

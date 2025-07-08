@@ -2,6 +2,7 @@
 
 #include <QtWidgets/QMainWindow>
 #include "ui_QtWidgetsApplication.h"
+#include <QPushButton>
 
 	class QtWidgetsApplication : public QMainWindow
 		{
